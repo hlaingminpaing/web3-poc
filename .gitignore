@@ -1,0 +1,11 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+node_modules/
+.env
+dist/
+coverage/
+artifacts/
+cache/
+.cache/
